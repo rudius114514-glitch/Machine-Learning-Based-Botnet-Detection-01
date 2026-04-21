@@ -1,0 +1,105 @@
+{
+  "scenarios": [
+    {
+      "scenario_id": 1,
+      "family": "Neris",
+      "activity_tags": ["IRC", "SPAM", "CF"],
+      "primary_behavior": "垃圾邮件/异常会话",
+      "notes": "Neris scenario with IRC-based botnet communication and spam/click-fraud activity."
+    },
+    {
+      "scenario_id": 2,
+      "family": "Neris",
+      "activity_tags": ["IRC", "SPAM", "CF"],
+      "primary_behavior": "垃圾邮件/异常会话",
+      "notes": "Neris scenario dominated by spam/click-fraud behavior."
+    },
+    {
+      "scenario_id": 3,
+      "family": "Rbot",
+      "activity_tags": ["IRC", "PS", "US"],
+      "primary_behavior": "扫描探测",
+      "notes": "Rbot scenario with IRC control traffic and clear port-scanning activity."
+    },
+    {
+      "scenario_id": 4,
+      "family": "Rbot",
+      "activity_tags": ["IRC", "DDoS", "US"],
+      "primary_behavior": "DDoS/拒绝服务",
+      "notes": "Rbot scenario associated with IRC control and DDoS behavior."
+    },
+    {
+      "scenario_id": 5,
+      "family": "Virut",
+      "activity_tags": ["SPAM", "PS", "HTTP"],
+      "primary_behavior": "下载/传播",
+      "notes": "Virut scenario combining HTTP communications, propagation and spam-like activity."
+    },
+    {
+      "scenario_id": 6,
+      "family": "Menti",
+      "activity_tags": ["PS"],
+      "primary_behavior": "扫描探测",
+      "notes": "Menti scenario characterized by aggressive port-scanning behavior."
+    },
+    {
+      "scenario_id": 7,
+      "family": "Sogou",
+      "activity_tags": ["HTTP"],
+      "primary_behavior": "C&C通信",
+      "notes": "Sogou scenario dominated by HTTP-based control traffic."
+    },
+    {
+      "scenario_id": 8,
+      "family": "Murlo",
+      "activity_tags": ["PS"],
+      "primary_behavior": "扫描探测",
+      "notes": "Murlo scenario with evident probing and scanning actions."
+    },
+    {
+      "scenario_id": 9,
+      "family": "Neris",
+      "activity_tags": ["IRC", "SPAM", "CF", "PS"],
+      "primary_behavior": "垃圾邮件/异常会话",
+      "notes": "Neris scenario with multiple monetization-oriented malicious sessions."
+    },
+    {
+      "scenario_id": 10,
+      "family": "Rbot",
+      "activity_tags": ["IRC", "DDoS", "US"],
+      "primary_behavior": "DDoS/拒绝服务",
+      "notes": "Rbot scenario highlighting IRC control and denial-of-service behavior."
+    },
+    {
+      "scenario_id": 11,
+      "family": "Rbot",
+      "activity_tags": ["IRC", "DDoS", "US"],
+      "primary_behavior": "DDoS/拒绝服务",
+      "notes": "Rbot scenario dominated by DDoS and unstable host activity."
+    },
+    {
+      "scenario_id": 12,
+      "family": "NSIS.ay",
+      "activity_tags": ["P2P"],
+      "primary_behavior": "C&C通信",
+      "notes": "NSIS.ay scenario using peer-to-peer botnet communication."
+    },
+    {
+      "scenario_id": 13,
+      "family": "Virut",
+      "activity_tags": ["SPAM", "PS", "HTTP"],
+      "primary_behavior": "下载/传播",
+      "notes": "Virut scenario involving HTTP traffic and propagation-like behavior."
+    }
+  ],
+  "activity_to_behavior": {
+    "IRC": "C&C通信",
+    "HTTP": "C&C通信",
+    "P2P": "C&C通信",
+    "PS": "扫描探测",
+    "DDoS": "DDoS/拒绝服务",
+    "SPAM": "垃圾邮件/异常会话",
+    "CF": "垃圾邮件/异常会话",
+    "US": "垃圾邮件/异常会话"
+  }
+}

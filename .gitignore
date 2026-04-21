@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.h5
+*.egg-info/
+.venv/
+venv/
+ENV/
+
+# Ignore all pickle files except the main model
+*.pkl
+!models/*.pkl
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Runtime
+data/runtime/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Logs
+logs/
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Build & cache
+.cache/
+coverage/
+.streamlit/
+dist/

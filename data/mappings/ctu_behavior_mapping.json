@@ -1,0 +1,39 @@
+{
+  "keywords": [
+    {
+      "keywords": ["neris"],
+      "behavior": "C&C通信",
+      "family": "Neris"
+    },
+    {
+      "keywords": ["rbot"],
+      "behavior": "DDoS/拒绝服务",
+      "family": "Rbot"
+    },
+    {
+      "keywords": ["virut"],
+      "behavior": "下载/传播",
+      "family": "Virut"
+    },
+    {
+      "keywords": ["murlo"],
+      "behavior": "垃圾邮件/异常会话",
+      "family": "Murlo"
+    },
+    {
+      "keywords": ["menti"],
+      "behavior": "扫描探测",
+      "family": "Menti"
+    },
+    {
+      "keywords": ["sogou"],
+      "behavior": "C&C通信",
+      "family": "Sogou"
+    },
+    {
+      "keywords": ["nsis"],
+      "behavior": "下载/传播",
+      "family": "NSIS"
+    }
+  ]
+}
